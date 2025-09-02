@@ -1,0 +1,5 @@
+# Manim Community Edition for animations
+manim>=0.18
+
+# Google Text-to-Speech
+gTTS>=2.5
